@@ -2,7 +2,7 @@
 # What does this robot do?
 
 def pick_up_cup():
-    print("Task: Picking up cup")
+    print("Task: Picking up a pen")
 # Open gripper and ensure it is indeed open
     gripper_open()
     if not gripper_is_open():
@@ -28,7 +28,7 @@ def pick_up_cup():
     if not arm_is_raised():
         print("ERROR: when trying to raise arm. Aborting task.")
         return  False
-    print("SUCCESS: cup picked up securely and arm is raised.")
+    print("SUCCESS: pen picked up securely and arm is raised.")
     return True
 
 
